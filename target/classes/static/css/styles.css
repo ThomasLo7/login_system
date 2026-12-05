@@ -1,0 +1,32 @@
+/* Estilos propios que complementan a Bootstrap */
+body {
+    background-color: #f1f4f8;
+    color: #1f2933;
+}
+
+/* Contenedor que centra la tarjeta de login / registro en la pantalla */
+.auth-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 420px;
+    border: 1px solid #dde3ea;
+    border-radius: 0.75rem;
+    box-shadow: 0 6px 24px rgba(31, 41, 51, 0.08);
+}
+
+/* Barra superior de la página privada */
+.app-navbar {
+    background-color: #ffffff;
+    border-bottom: 1px solid #dde3ea;
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.18);
+}

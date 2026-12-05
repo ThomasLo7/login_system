@@ -1,6 +1,6 @@
 # Sistema de login y registro — Spring Boot 3.5 + Spring Security 6 + Thymeleaf
 
-# Nombre del estudiante: Thomas Becerra Lozano
+## Nombre del estudiante: Thomas Becerra Lozano
 
 ## Estructura del proyecto
 
